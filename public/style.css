@@ -1,0 +1,8 @@
+body { margin: 0; font-family: sans-serif; display: flex; flex-direction: column; height: 100vh; }
+.toolbar { display: flex; align-items: center; gap: 2rem; padding: 1rem; background: #f0f0f0; border-bottom: 1px solid #ccc; }
+.tool-section { display: flex; align-items: center; gap: 0.5rem; }
+.color-palette { display: flex; gap: 0.5rem; }
+.color-swatch { width: 25px; height: 25px; border-radius: 50%; cursor: pointer; border: 2px solid transparent; }
+.color-swatch.active { border-color: #007bff; }
+#clear-btn { padding: 8px 15px; border-radius: 5px; border: 1px solid #ccc; cursor: pointer; }
+#whiteboard { flex-grow: 1; display: block; background: white; }
